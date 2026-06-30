@@ -1,0 +1,63 @@
+[
+  {
+    "SessionId": "045a524f-8de2-44b9-8513-aa797d2b3d85",
+    "Context": {
+      "FieldId": "89184fa3-10b7-0e53-3d25-175480459b07",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "HostSystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2025-08-21T12:57:00.0990983Z",
+      "Version": "1.25.4",
+      "AwayTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [],
+        "ShortName": "TestK"
+      },
+      "HomeTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [],
+        "ShortName": "TeamX"
+      },
+      "Location": {
+        "Field": {
+          "Id": "89184fa3-10b7-0e53-3d25-175480459b07",
+          "Name": "RELEASE APP TEST FIELD",
+          "ShortName": "TEST"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "Verified": false,
+      "IsDeleted": false,
+      "StrikeZone": {
+        "Name": "",
+        "WidthInches": 19.06,
+        "HeightInches": 21.06,
+        "OffsetXInches": 0.0,
+        "OffsetYInches": 19.47,
+        "BallDiameterInches": 2.94
+      },
+      "SessionType": "Adhoc",
+      "GameReference": "20240912-TEST-Private-2",
+      "PrivateSession": true,
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2025-08-12T11:22:45.215Z",
+        "SessionEndedLocal": "2025-08-12T13:22:45.2151646+02:00",
+        "SessionStartedUtc": "2025-08-12T11:10:22.879Z",
+        "SessionStartedLocal": "2025-08-12T13:10:22.8795591+02:00"
+      },
+      "DailySequenceNumber": 2,
+      "IsVideoCaptureEnabled": true
+    }
+  }
+]
