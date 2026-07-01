@@ -5,6 +5,7 @@ Configuration: copy .env.example to .env and fill in ENDPOINT_URL and API_KEY.
 
 import json
 import logging
+import re
 import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -33,18 +34,23 @@ log = logging.getLogger(__name__)
 
 def build_payload(session: dict) -> dict:
     session_id = session["SessionId"]
-    now_utc = (datetime.now(timezone.utc) - timedelta(days=5)).isoformat(timespec="milliseconds").replace("+00:00", "Z")
+    target_date = datetime.now(timezone.utc) - timedelta(days=5)
+    now_utc = target_date.isoformat(timespec="milliseconds").replace("+00:00", "Z")
+
+    message = {**session["Message"], "Time": now_utc, "SessionId": session_id}
+
+    game_reference = message.get("GameReference")
+    if game_reference:
+        message["GameReference"] = re.sub(
+            r"^\d{8}", target_date.strftime("%Y%m%d"), game_reference
+        )
 
     return {
         "Context": {
             **session["Context"],
             "SessionId": session_id,
         },
-        "Message": {
-            **session["Message"],
-            "Time": now_utc,
-            "SessionId": session_id,
-        },
+        "Message": message,
     }
 
 
