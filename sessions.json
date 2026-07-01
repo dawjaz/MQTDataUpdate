@@ -56,8 +56,1268 @@
         "SessionStartedUtc": "2025-08-12T11:10:22.879Z",
         "SessionStartedLocal": "2025-08-12T13:10:22.8795591+02:00"
       },
+      "SessionTaggingState": {
+        "State": "SessionSubmittedByTagger"
+      },
       "DailySequenceNumber": 2,
       "IsVideoCaptureEnabled": true
+    }
+  },
+  {
+    "SessionId": "f00d0154-7b0a-4ff4-99fc-3282ddf68ceb",
+    "Context": {
+      "FieldId": "89184fa3-10b7-0e53-3d25-175480459b07",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "HostSystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2025-09-04T13:45:36.8826846Z",
+      "Level": {
+        "Id": "ed8e0c32-e877-4ecd-87fa-8da51d8c4eca",
+        "Name": "TeamExclusive"
+      },
+      "League": {
+        "Id": "74464709-7a15-4ba9-8683-a209de89ee4f",
+        "Name": "Team Exclusive",
+        "ShortName": "Team",
+        "HidePitchLocation": false
+      },
+      "Tagger": {},
+      "RuleSet": "americanLeague",
+      "Version": "1.33.5",
+      "AwayTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [
+          {
+            "Id": "4353fda2-f031-41ef-2f52-08dcdd1ba625",
+            "Height": 71.26,
+            "NameRef": "Twelve, Test ",
+            "Position": "C",
+            "ForeignIds": ["AMA-10624826"],
+            "BattingOrder": 0,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 40.0,
+            "StrikeZoneBottom": 20.0,
+            "BattingHandedness": "Left",
+            "PitchingHandedness": "Left"
+          },
+          {
+            "Id": "784c23d6-4659-4bc6-a392-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Three, Test",
+            "Position": "1B",
+            "ForeignIds": ["AMA-10195420"],
+            "BattingOrder": 1,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 43.0,
+            "StrikeZoneBottom": 23.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "9858931c-658a-4410-a393-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Four, Test",
+            "Position": "2B",
+            "ForeignIds": ["AMA-10195421"],
+            "BattingOrder": 2,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 40.06,
+            "StrikeZoneBottom": 20.06,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "00eca4ad-bbee-484a-a394-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Five, Test",
+            "Position": "3B",
+            "ForeignIds": ["AMA-10195422"],
+            "BattingOrder": 3,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 40.16,
+            "StrikeZoneBottom": 21.06,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "af248d2c-8687-48d0-a395-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Six, Test",
+            "Position": "SS",
+            "ForeignIds": ["AMA-10195423"],
+            "BattingOrder": 4,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 46.0,
+            "StrikeZoneBottom": 22.06,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "ce9e2135-6a4a-4d5f-a398-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Nine, Test",
+            "Position": "LF",
+            "ForeignIds": ["AMA-10195426"],
+            "BattingOrder": 5,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 49.0,
+            "StrikeZoneBottom": 20.34,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "dc574066-bc2d-4271-a396-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Seven, Test",
+            "Position": "RF",
+            "ForeignIds": ["AMA-10195424"],
+            "BattingOrder": 6,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 47.0,
+            "StrikeZoneBottom": 19.13,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "8eb4dde2-10a6-464b-a397-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Eight, Test",
+            "Position": "CF",
+            "ForeignIds": ["AMA-10195425"],
+            "BattingOrder": 7,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 36.61,
+            "StrikeZoneBottom": 14.96,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "859e6dad-a1a5-470f-4393-08dc15d160aa",
+            "Height": 71.26,
+            "NameRef": "Eleven, Test",
+            "Position": "DH",
+            "ForeignIds": ["AMA-10195441"],
+            "BattingOrder": 8,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 42.19,
+            "StrikeZoneBottom": 18.94,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "4bda5b78-9f32-4fd5-a390-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "One, Test",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195418"],
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 41.0,
+            "StrikeZoneBottom": 21.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TestK",
+        "ExternalId": "TM-TMTK2024"
+      },
+      "HomeTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [
+          {
+            "Id": "7ba81427-2fbb-432e-4cf6-08dd7e47bd62",
+            "Height": 78.74,
+            "NameRef": "Player, Cypress Test",
+            "Position": "C",
+            "ForeignIds": ["AMA-10668602", "TMBB-1000143435"],
+            "BattingOrder": 0,
+            "JerseyNumber": "77",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Both",
+            "PitchingHandedness": "Both"
+          },
+          {
+            "Id": "7c4aebe4-7716-42ac-0a9f-08dd4b274f10",
+            "Height": 189.0,
+            "NameRef": "Player, Twentyfour X",
+            "Position": "1B",
+            "ForeignIds": ["AMA-10659199", "TMBB-1000139717"],
+            "BattingOrder": 1,
+            "JerseyNumber": "24",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 22.0,
+            "BattingHandedness": "Left",
+            "PitchingHandedness": "Left"
+          },
+          {
+            "Id": "8ddc0273-280a-41f7-a39d-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Four, Player X",
+            "Position": "2B",
+            "ForeignIds": ["AMA-10195431"],
+            "BattingOrder": 2,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 40.06,
+            "StrikeZoneBottom": 20.03,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "83b3ecc3-b075-4668-a39e-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Five, Player X",
+            "Position": "3B",
+            "ForeignIds": ["AMA-10195432"],
+            "BattingOrder": 3,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 20.43,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "b87f7124-3c42-459c-6d83-08dd3e94ab56",
+            "Height": 180.0,
+            "NameRef": "Player, Cypress",
+            "Position": "SS",
+            "ForeignIds": ["AMA-10657398", "TMBB-1000139176"],
+            "BattingOrder": 4,
+            "JerseyNumber": "100",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 40.25,
+            "StrikeZoneBottom": 21.25,
+            "BattingHandedness": "Left",
+            "PitchingHandedness": "Left"
+          },
+          {
+            "Id": "72447089-f430-4a6b-a3a2-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Nine, Player X",
+            "Position": "LF",
+            "ForeignIds": ["AMA-10195436"],
+            "BattingOrder": 5,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 22.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "a7b7dd54-7a3b-42a7-a3a0-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Seven, Player X",
+            "Position": "RF",
+            "ForeignIds": ["AMA-10195434"],
+            "BattingOrder": 6,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 22.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "8a87fdfc-a078-40ae-a3a1-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "Eight, Player X",
+            "Position": "CF",
+            "ForeignIds": ["AMA-10195435"],
+            "BattingOrder": 7,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 20.43,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "847271b7-5b5e-4a15-4392-08dc15d160aa",
+            "Height": 71.26,
+            "NameRef": "Eleven, Player X",
+            "Position": "DH",
+            "ForeignIds": ["AMA-10195440", "PBR-000002"],
+            "BattingOrder": 8,
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 20.51,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "53d249b7-86b5-4543-a39a-08dbff982878",
+            "Height": 71.26,
+            "NameRef": "One, Player X",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195428", "PBR-000001"],
+            "JerseyNumber": "",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 40.06,
+            "StrikeZoneBottom": 20.43,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TeamX",
+        "ExternalId": "3azgz8f041f"
+      },
+      "Location": {
+        "Field": {
+          "Id": "89184fa3-10b7-0e53-3d25-175480459b07",
+          "Name": "RELEASE APP TEST FIELD",
+          "ShortName": "TEST"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "Verified": false,
+      "IsDeleted": false,
+      "StrikeZone": {
+        "Name": "",
+        "Locations": [
+          {
+            "OffsetY": 0.0,
+            "LocationType": "Back",
+            "BottomExtension": 0.0
+          },
+          {
+            "OffsetY": 0.0,
+            "LocationType": "Middle",
+            "BottomExtension": 0.0
+          },
+          {
+            "OffsetY": 0.0,
+            "LocationType": "Front",
+            "BottomExtension": 0.0
+          }
+        ],
+        "BallDiameter": 2.94,
+        "ActiveStrikeZone": "TopAndBottomBased",
+        "StaticStrikeZoneTop": 40.53,
+        "HeightStrikeZoneWidth": 17.5,
+        "StaticStrikeZoneWidth": 19.06,
+        "StaticStrikeZoneBottom": 21.06,
+        "TopBottomStrikeZoneWidth": 17.5,
+        "HeightStrikeZoneTopPercentage": 56.35,
+        "HeightStrikeZoneBottomPercentage": 27.64
+      },
+      "SessionType": "Adhoc",
+      "GameReference": "20250904-TEST-Private-1",
+      "PrivateSession": true,
+      "Is3DSpinEnabled": true,
+      "BatTrackingState": {
+        "BatFinalHash": "8A56F7EE01D7DAD7E7DC50B905F946CB",
+        "BatFinalCount": 4,
+        "BatRawPositionsHash": "C46AED5DE0339FB579D7182B4842FB03",
+        "BatRawPositionsCount": 4,
+        "BatFinalHashRuleVersion": "1.0.0",
+        "BatRawPositionsHashRuleVersion": "1.0.0"
+      },
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2025-09-04T13:45:17.468Z",
+        "SessionEndedLocal": "2025-09-04T15:45:17.4688340+02:00",
+        "SessionStartedUtc": "2025-09-04T13:44:21.011Z",
+        "SessionStartedLocal": "2025-09-04T15:44:21.0117862+02:00"
+      },
+      "DailySequenceNumber": 1,
+      "SessionTaggingState": {
+        "State": "SessionSubmittedByTagger",
+        "PlayHash": "7126D6D31821267FBAC559DDE2D6EF87",
+        "InitialLineupSetUtc": "2025-09-04T13:44:30.775Z",
+        "InitialLineupSetLocal": "2025-09-04T15:44:30.7750000+02:00",
+        "PlayCountAfterApproval": 3,
+        "SessionSubmittedByTaggerUtc": "2025-09-04T13:45:36.8389614Z",
+        "SessionSubmittedByTaggerLocal": "2025-09-04T15:45:36.8389614+02:00"
+      },
+      "IsBatTrackingEnabled": true,
+      "OwningOrganizationId": "9939933f-99ee-4eb6-9962-8ab99e15ce44",
+      "IsVideoCaptureEnabled": true,
+      "PlayerTrackingVerified": false,
+      "IsPlayerTrackingEnabled": false,
+      "SystemConfigurationState": {
+        "Is3DSpinEnabled": true,
+        "IsRoboUmpEnabled": true,
+        "IsPtuVideoEnabled": true,
+        "IsBatTrackingEnabled": true,
+        "IsPlayerTrackingEnabled": true,
+        "IsPlayerPositioningEnabled": true,
+        "IsNonNetworkedSystemEnabled": false,
+        "IsActiveMQIntegrationEnabled": false,
+        "IsPitchComIntegrationEnabled": true,
+        "IsArmingToolIntegrationEnabled": true,
+        "IsScoreboardIntegrationEnabled": true,
+        "IsUploadDevelopmentDataEnabled": false,
+        "IsBroadcastFeedIntegrationEnabled": true,
+        "IsLimitedInternetBandwidthEnabled": false,
+        "IsEdgertronicCameraIntegrationEnabled": false
+      },
+      "IsPlayerPositioningEnabled": true
+    }
+  },
+  {
+    "SessionId": "f013ff3d-6336-412b-a62d-5606252ea2ee",
+    "Context": {
+      "FieldId": "d9012e2c-8cf6-40ac-bd43-08dc85fdf5b5",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "2d81cc2e-9d90-497d-a662-19178d947b7d",
+      "HostSystemId": "2d81cc2e-9d90-497d-a662-19178d947b7d",
+      "AppServiceVersion": "1.1.394.0-rel",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2024-09-03T01:28:10.6657483Z",
+      "Level": {
+        "Id": "ed8e0c32-e877-4ecd-87fa-8da51d8c4eca",
+        "Name": "TeamExclusive"
+      },
+      "League": {
+        "Id": "74464709-7a15-4ba9-8683-a209de89ee4f",
+        "Name": "Team Exclusive",
+        "ShortName": "Team"
+      },
+      "Tagger": {},
+      "RuleSet": "americanLeague",
+      "Version": "1.26.1",
+      "AwayTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [
+          {
+            "Id": "859e6dad-a1a5-470f-4393-08dc15d160aa",
+            "Height": 190.0,
+            "NameRef": "Eleven, Test",
+            "Position": "C",
+            "ForeignIds": ["AMA-10195441"],
+            "BattingOrder": 0,
+            "JerseyNumber": "65",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 54.0,
+            "StrikeZoneBottom": 15.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "784c23d6-4659-4bc6-a392-08dbff982878",
+            "Height": 74.0,
+            "NameRef": "Three, Test",
+            "Position": "1B",
+            "ForeignIds": ["AMA-10195420"],
+            "BattingOrder": 1,
+            "JerseyNumber": "3",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 43.0,
+            "StrikeZoneBottom": 23.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "9858931c-658a-4410-a393-08dbff982878",
+            "Height": 75.0,
+            "NameRef": "Four, Test",
+            "Position": "2B",
+            "ForeignIds": ["AMA-10195421"],
+            "BattingOrder": 2,
+            "JerseyNumber": "4",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 24.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "00eca4ad-bbee-484a-a394-08dbff982878",
+            "Height": 76.0,
+            "NameRef": "Five, Test",
+            "Position": "3B",
+            "ForeignIds": ["AMA-10195422"],
+            "BattingOrder": 3,
+            "JerseyNumber": "5",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 45.0,
+            "StrikeZoneBottom": 25.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "af248d2c-8687-48d0-a395-08dbff982878",
+            "Height": 77.0,
+            "NameRef": "Six, Test",
+            "Position": "SS",
+            "ForeignIds": ["AMA-10195423"],
+            "BattingOrder": 4,
+            "JerseyNumber": "6",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 46.0,
+            "StrikeZoneBottom": 26.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "ce9e2135-6a4a-4d5f-a398-08dbff982878",
+            "Height": 80.0,
+            "NameRef": "Nine, Test",
+            "Position": "LF",
+            "ForeignIds": ["AMA-10195426"],
+            "BattingOrder": 5,
+            "JerseyNumber": "9",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 49.0,
+            "StrikeZoneBottom": 29.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "dc574066-bc2d-4271-a396-08dbff982878",
+            "Height": 78.0,
+            "NameRef": "Seven, Test",
+            "Position": "RF",
+            "ForeignIds": ["AMA-10195424"],
+            "BattingOrder": 6,
+            "JerseyNumber": "7",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 47.0,
+            "StrikeZoneBottom": 27.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "8eb4dde2-10a6-464b-a397-08dbff982878",
+            "Height": 79.0,
+            "NameRef": "Eight, Test",
+            "Position": "CF",
+            "ForeignIds": ["AMA-10195425"],
+            "BattingOrder": 7,
+            "JerseyNumber": "8",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 48.0,
+            "StrikeZoneBottom": 28.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "cafb4125-d1a9-4055-a399-08dbff982878",
+            "Height": 81.0,
+            "NameRef": "Ten, Test",
+            "Position": "DH",
+            "ForeignIds": ["AMA-10195427"],
+            "BattingOrder": 8,
+            "JerseyNumber": "10",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 50.0,
+            "StrikeZoneBottom": 30.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "4bda5b78-9f32-4fd5-a390-08dbff982878",
+            "Height": 72.0,
+            "NameRef": "One, Test",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195418"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 41.0,
+            "StrikeZoneBottom": 21.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TestK"
+      },
+      "HomeTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [
+          {
+            "Id": "847271b7-5b5e-4a15-4392-08dc15d160aa",
+            "Height": 180.0,
+            "NameRef": "Eleven, Player X",
+            "Position": "C",
+            "ForeignIds": ["AMA-10195440"],
+            "BattingOrder": 0,
+            "JerseyNumber": "31",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 44.0,
+            "StrikeZoneBottom": 15.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "2de4d972-fa40-49bc-a39c-08dbff982878",
+            "Height": 67.0,
+            "NameRef": "Three, Player X",
+            "Position": "1B",
+            "ForeignIds": ["AMA-10195430"],
+            "BattingOrder": 1,
+            "JerseyNumber": "3",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "8ddc0273-280a-41f7-a39d-08dbff982878",
+            "Height": 68.0,
+            "NameRef": "Four, Player X",
+            "Position": "2B",
+            "ForeignIds": ["AMA-10195431"],
+            "BattingOrder": 2,
+            "JerseyNumber": "4",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "83b3ecc3-b075-4668-a39e-08dbff982878",
+            "Height": 69.0,
+            "NameRef": "Five, Player X",
+            "Position": "3B",
+            "ForeignIds": ["AMA-10195432"],
+            "BattingOrder": 3,
+            "JerseyNumber": "5",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "6bf407cd-8f5b-48bb-a39f-08dbff982878",
+            "Height": 70.0,
+            "NameRef": "Six, Player X",
+            "Position": "SS",
+            "ForeignIds": ["AMA-10195433"],
+            "BattingOrder": 4,
+            "JerseyNumber": "6",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "72447089-f430-4a6b-a3a2-08dbff982878",
+            "Height": 73.0,
+            "NameRef": "Nine, Player X",
+            "Position": "LF",
+            "ForeignIds": ["AMA-10195436"],
+            "BattingOrder": 5,
+            "JerseyNumber": "9",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "a7b7dd54-7a3b-42a7-a3a0-08dbff982878",
+            "Height": 71.0,
+            "NameRef": "Seven, Player X",
+            "Position": "RF",
+            "ForeignIds": ["AMA-10195434"],
+            "BattingOrder": 6,
+            "JerseyNumber": "7",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "8a87fdfc-a078-40ae-a3a1-08dbff982878",
+            "Height": 72.0,
+            "NameRef": "Eight, Player X",
+            "Position": "CF",
+            "ForeignIds": ["AMA-10195435"],
+            "BattingOrder": 7,
+            "JerseyNumber": "8",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "d717a9d6-28d3-471b-a3a3-08dbff982878",
+            "Height": 74.0,
+            "NameRef": "Ten, Player X",
+            "Position": "DH",
+            "ForeignIds": ["AMA-10195437"],
+            "BattingOrder": 8,
+            "JerseyNumber": "10",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          },
+          {
+            "Id": "53d249b7-86b5-4543-a39a-08dbff982878",
+            "Height": 65.0,
+            "NameRef": "One, Player X",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195428"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "StrikeZoneTop": 0.0,
+            "StrikeZoneBottom": 0.0,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TeamX",
+        "ExternalId": "3azgz8f041f"
+      },
+      "Location": {
+        "Field": {
+          "Id": "d9012e2c-8cf6-40ac-bd43-08dc85fdf5b5",
+          "Name": "DRNeergaardsvej-Release-Test-Server",
+          "ShortName": "DRNeergaardsvej-Release-Test-Server"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "2d81cc2e-9d90-497d-a662-19178d947b7d",
+      "Verified": false,
+      "IsDeleted": false,
+      "StrikeZone": {
+        "Name": "",
+        "WidthInches": 19.06,
+        "BallDiameter": 2.94,
+        "HeightInches": 21.06,
+        "OffsetXInches": 0.0,
+        "OffsetYInches": 19.47,
+        "ActiveStrikeZone": "TopAndBottomBased",
+        "BallDiameterInches": 2.94,
+        "StaticStrikeZoneTop": 40.53,
+        "HeightStrikeZoneWidth": 17.0,
+        "StaticStrikeZoneWidth": 19.06,
+        "StaticStrikeZoneBottom": 21.06,
+        "TopBottomStrikeZoneWidth": 17.0,
+        "HeightStrikeZoneTopPercentage": 72,
+        "HeightStrikeZoneBottomPercentage": 21
+      },
+      "SessionType": "Adhoc",
+      "GameReference": "20240902-DRNeergaardsvej-Release-Test-Server-Private-1",
+      "PrivateSession": true,
+      "Is3DSpinEnabled": false,
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2024-09-02T13:40:02.786Z",
+        "SessionEndedLocal": "2024-09-02T15:40:02.7866251+02:00",
+        "SessionStartedUtc": "2024-09-02T13:27:13.83Z",
+        "SessionStartedLocal": "2024-09-02T15:27:13.8301133+02:00"
+      },
+      "DailySequenceNumber": 1,
+      "PlayerTrackingState": {
+        "PostProcessPlayerTracking": true
+      },
+      "SessionTaggingState": {
+        "State": "SessionSubmittedBySystem",
+        "InitialLineupSetUtc": "2024-09-02T13:27:36.386Z",
+        "InitialLineupSetLocal": "2024-09-02T15:27:36.3860000+02:00",
+        "SessionSubmittedBySystemUtc": "2024-09-03T01:28:10.6173152Z",
+        "SessionSubmittedBySystemLocal": "2024-09-03T03:28:10.6173152+02:00"
+      },
+      "OwningOrganizationId": "9939933f-99ee-4eb6-9962-8ab99e15ce44",
+      "BaselineCalibrationId": "476e6d8d-819a-4e99-86e3-0e425bd0d3a5",
+      "IsVideoCaptureEnabled": true,
+      "PlayerTrackingVerified": false,
+      "IsPlayerTrackingEnabled": true,
+      "SystemConfigurationState": {
+        "Is3DSpinEnabled": false,
+        "IsRoboUmpEnabled": true,
+        "IsPtuVideoEnabled": true,
+        "IsPlayerTrackingEnabled": true,
+        "IsPlayerPositioningEnabled": true,
+        "IsNonNetworkedSystemEnabled": false,
+        "IsActiveMQIntegrationEnabled": false,
+        "IsPitchComIntegrationEnabled": true,
+        "IsArmingToolIntegrationEnabled": false,
+        "IsScoreboardIntegrationEnabled": true,
+        "IsUploadDevelopmentDataEnabled": false,
+        "IsBroadcastFeedIntegrationEnabled": true,
+        "IsLimitedInternetBandwidthEnabled": false,
+        "IsEdgertronicCameraIntegrationEnabled": true
+      },
+      "IsPlayerPositioningEnabled": true
+    }
+  },
+  {
+    "SessionId": "df7efc92-b726-4915-a1ea-ab45ae71d496",
+    "Context": {
+      "FieldId": "89184fa3-10b7-0e53-3d25-175480459b07",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "HostSystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "AppServiceVersion": "1.1.391.0-rel",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2024-09-19T04:03:46.5770806Z",
+      "Level": {
+        "Id": "ed8e0c32-e877-4ecd-87fa-8da51d8c4eca",
+        "Name": "TeamExclusive"
+      },
+      "League": {
+        "Id": "74464709-7a15-4ba9-8683-a209de89ee4f",
+        "Name": "Team Exclusive",
+        "ShortName": "Team"
+      },
+      "Version": "1.25.4",
+      "AwayTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [
+          {
+            "Id": "53d249b7-86b5-4543-a39a-08dbff982878",
+            "NameRef": "Player X One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195428"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TeamX"
+      },
+      "HomeTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [
+          {
+            "Id": "4bda5b78-9f32-4fd5-a390-08dbff982878",
+            "NameRef": "Test One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195418"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TestK"
+      },
+      "Location": {
+        "Field": {
+          "Id": "89184fa3-10b7-0e53-3d25-175480459b07",
+          "Name": "RELEASE APP TEST FIELD",
+          "ShortName": "TEST"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "Verified": false,
+      "IsDeleted": false,
+      "SessionType": "Adhoc",
+      "GameReference": "20240919-TEST-1",
+      "PrivateSession": false,
+      "Is3DSpinEnabled": true,
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2024-09-19T04:03:46.5764199Z",
+        "SessionEndedLocal": "2024-09-19T06:03:46.5764199+02:00",
+        "SessionStartedUtc": "2024-09-19T04:03:36.471Z",
+        "SessionStartedLocal": "2024-09-19T06:03:36.4714329+02:00"
+      },
+      "SessionTaggingState": {
+        "State": "SessionSubmittedByTagger"
+      },
+      "DailySequenceNumber": 1,
+      "PlayerTrackingState": {
+        "PostProcessPlayerTracking": false
+      },
+      "OwningOrganizationId": "9939933f-99ee-4eb6-9962-8ab99e15ce44",
+      "IsVideoCaptureEnabled": true,
+      "PlayerTrackingVerified": false,
+      "IsPlayerTrackingEnabled": true,
+      "SystemConfigurationState": {
+        "Is3DSpinEnabled": true,
+        "IsRoboUmpEnabled": true,
+        "IsPtuVideoEnabled": true,
+        "IsPlayerTrackingEnabled": true,
+        "IsPlayerPositioningEnabled": true,
+        "IsNonNetworkedSystemEnabled": false,
+        "IsActiveMQIntegrationEnabled": false,
+        "IsPitchComIntegrationEnabled": true,
+        "IsArmingToolIntegrationEnabled": true,
+        "IsScoreboardIntegrationEnabled": true,
+        "IsUploadDevelopmentDataEnabled": false,
+        "IsBroadcastFeedIntegrationEnabled": true,
+        "IsLimitedInternetBandwidthEnabled": false,
+        "IsEdgertronicCameraIntegrationEnabled": true
+      },
+      "IsPlayerPositioningEnabled": true
+    }
+  },
+  {
+    "SessionId": "98ca6928-bd31-416a-a723-ae65ea11d6ab",
+    "Context": {
+      "FieldId": "89184fa3-10b7-0e53-3d25-175480459b07",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "HostSystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "AppServiceVersion": "1.1.391.0-rel",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2024-09-19T04:04:01.2011712Z",
+      "Level": {
+        "Id": "ed8e0c32-e877-4ecd-87fa-8da51d8c4eca",
+        "Name": "TeamExclusive"
+      },
+      "League": {
+        "Id": "74464709-7a15-4ba9-8683-a209de89ee4f",
+        "Name": "Team Exclusive",
+        "ShortName": "Team"
+      },
+      "Version": "1.25.4",
+      "AwayTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [
+          {
+            "Id": "53d249b7-86b5-4543-a39a-08dbff982878",
+            "NameRef": "Player X One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195428"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TeamX"
+      },
+      "HomeTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [
+          {
+            "Id": "4bda5b78-9f32-4fd5-a390-08dbff982878",
+            "NameRef": "Test One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195418"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TestK"
+      },
+      "Location": {
+        "Field": {
+          "Id": "89184fa3-10b7-0e53-3d25-175480459b07",
+          "Name": "RELEASE APP TEST FIELD",
+          "ShortName": "TEST"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "Verified": false,
+      "IsDeleted": false,
+      "SessionType": "Adhoc",
+      "GameReference": "20240919-TEST-2",
+      "PrivateSession": false,
+      "Is3DSpinEnabled": true,
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2024-09-19T04:04:01.2001426Z",
+        "SessionEndedLocal": "2024-09-19T06:04:01.2001426+02:00",
+        "SessionStartedUtc": "2024-09-19T04:03:59.035Z",
+        "SessionStartedLocal": "2024-09-19T06:03:59.0358742+02:00"
+      },
+      "SessionTaggingState": {
+        "State": "SessionSubmittedByTagger"
+      },
+      "DailySequenceNumber": 2,
+      "PlayerTrackingState": {
+        "PostProcessPlayerTracking": false
+      },
+      "OwningOrganizationId": "9939933f-99ee-4eb6-9962-8ab99e15ce44",
+      "IsVideoCaptureEnabled": true,
+      "PlayerTrackingVerified": false,
+      "IsPlayerTrackingEnabled": true,
+      "SystemConfigurationState": {
+        "Is3DSpinEnabled": true,
+        "IsRoboUmpEnabled": true,
+        "IsPtuVideoEnabled": true,
+        "IsPlayerTrackingEnabled": true,
+        "IsPlayerPositioningEnabled": true,
+        "IsNonNetworkedSystemEnabled": false,
+        "IsActiveMQIntegrationEnabled": false,
+        "IsPitchComIntegrationEnabled": true,
+        "IsArmingToolIntegrationEnabled": true,
+        "IsScoreboardIntegrationEnabled": true,
+        "IsUploadDevelopmentDataEnabled": false,
+        "IsBroadcastFeedIntegrationEnabled": true,
+        "IsLimitedInternetBandwidthEnabled": false,
+        "IsEdgertronicCameraIntegrationEnabled": true
+      },
+      "IsPlayerPositioningEnabled": true
+    }
+  },
+  {
+    "SessionId": "81beafb4-c216-42ee-b98e-569c3ff958ae",
+    "Context": {
+      "FieldId": "89184fa3-10b7-0e53-3d25-175480459b07",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "HostSystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "AppServiceVersion": "1.1.391.0-rel",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2024-09-19T06:32:52.5872937Z",
+      "Level": {
+        "Id": "ed8e0c32-e877-4ecd-87fa-8da51d8c4eca",
+        "Name": "TeamExclusive"
+      },
+      "League": {
+        "Id": "74464709-7a15-4ba9-8683-a209de89ee4f",
+        "Name": "Team Exclusive",
+        "ShortName": "Team"
+      },
+      "Version": "1.25.4",
+      "AwayTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [
+          {
+            "Id": "53d249b7-86b5-4543-a39a-08dbff982878",
+            "NameRef": "Player X One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195428"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TeamX"
+      },
+      "HomeTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [
+          {
+            "Id": "4bda5b78-9f32-4fd5-a390-08dbff982878",
+            "NameRef": "Test One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195418"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TestK"
+      },
+      "Location": {
+        "Field": {
+          "Id": "89184fa3-10b7-0e53-3d25-175480459b07",
+          "Name": "RELEASE APP TEST FIELD",
+          "ShortName": "TEST"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "Verified": false,
+      "IsDeleted": false,
+      "SessionType": "Adhoc",
+      "GameReference": "20240919-TEST-4",
+      "PrivateSession": false,
+      "Is3DSpinEnabled": true,
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2024-09-19T06:32:52.5866031Z",
+        "SessionEndedLocal": "2024-09-19T08:32:52.5866031+02:00",
+        "SessionStartedUtc": "2024-09-19T06:32:48.914Z",
+        "SessionStartedLocal": "2024-09-19T08:32:48.9149605+02:00"
+      },
+      "SessionTaggingState": {
+        "State": "SessionSubmittedByTagger"
+      },
+      "DailySequenceNumber": 4,
+      "PlayerTrackingState": {
+        "PostProcessPlayerTracking": false
+      },
+      "OwningOrganizationId": "9939933f-99ee-4eb6-9962-8ab99e15ce44",
+      "IsVideoCaptureEnabled": true,
+      "PlayerTrackingVerified": false,
+      "IsPlayerTrackingEnabled": true,
+      "SystemConfigurationState": {
+        "Is3DSpinEnabled": true,
+        "IsRoboUmpEnabled": true,
+        "IsPtuVideoEnabled": true,
+        "IsPlayerTrackingEnabled": true,
+        "IsPlayerPositioningEnabled": true,
+        "IsNonNetworkedSystemEnabled": false,
+        "IsActiveMQIntegrationEnabled": false,
+        "IsPitchComIntegrationEnabled": true,
+        "IsArmingToolIntegrationEnabled": true,
+        "IsScoreboardIntegrationEnabled": true,
+        "IsUploadDevelopmentDataEnabled": false,
+        "IsBroadcastFeedIntegrationEnabled": true,
+        "IsLimitedInternetBandwidthEnabled": false,
+        "IsEdgertronicCameraIntegrationEnabled": true
+      },
+      "IsPlayerPositioningEnabled": true
+    }
+  },
+  {
+    "SessionId": "b21f9a18-8c70-43a8-90ad-2f4a8cc1995b",
+    "Context": {
+      "FieldId": "89184fa3-10b7-0e53-3d25-175480459b07",
+      "VenueId": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+      "Version": "1.1.0",
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "HostSystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "AppServiceVersion": "1.1.391.0-rel",
+      "ExternalSessionId": null
+    },
+    "Message": {
+      "Time": "2024-09-19T06:33:15.7326943Z",
+      "Level": {
+        "Id": "ed8e0c32-e877-4ecd-87fa-8da51d8c4eca",
+        "Name": "TeamExclusive"
+      },
+      "League": {
+        "Id": "74464709-7a15-4ba9-8683-a209de89ee4f",
+        "Name": "Team Exclusive",
+        "ShortName": "Team"
+      },
+      "Version": "1.25.4",
+      "AwayTeam": {
+        "Id": "ec5a2bb0-b121-4de3-b119-c4b86685a744",
+        "Name": "Trackman Team X",
+        "Lineup": [
+          {
+            "Id": "53d249b7-86b5-4543-a39a-08dbff982878",
+            "NameRef": "Player X One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195428"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TeamX"
+      },
+      "HomeTeam": {
+        "Id": "8ccdefed-1b36-4b5f-badb-b1928dfd2aa2",
+        "Name": "Trackman Team K",
+        "Lineup": [
+          {
+            "Id": "4bda5b78-9f32-4fd5-a390-08dbff982878",
+            "NameRef": "Test One",
+            "Position": "P",
+            "ForeignIds": ["AMA-10195418"],
+            "JerseyNumber": "1",
+            "IsPlaceholder": false,
+            "BattingHandedness": "Right",
+            "PitchingHandedness": "Right"
+          }
+        ],
+        "ShortName": "TestK"
+      },
+      "Location": {
+        "Field": {
+          "Id": "89184fa3-10b7-0e53-3d25-175480459b07",
+          "Name": "RELEASE APP TEST FIELD",
+          "ShortName": "TEST"
+        },
+        "Venue": {
+          "Id": "cdd9c1f2-3368-4432-b6e4-3fa4b9ec2ad0",
+          "Name": "RELEASE TRACKMAN HQ"
+        }
+      },
+      "SystemId": "9f9ec028-410c-49ca-94c2-5f427d6358ec",
+      "Verified": false,
+      "IsDeleted": false,
+      "SessionType": "Adhoc",
+      "GameReference": "20240919-TEST-5",
+      "PrivateSession": false,
+      "Is3DSpinEnabled": true,
+      "SessionModeState": {
+        "State": "SessionEnded",
+        "SessionEndedUtc": "2024-09-19T06:33:15.7319393Z",
+        "SessionEndedLocal": "2024-09-19T08:33:15.7319393+02:00",
+        "SessionStartedUtc": "2024-09-19T06:33:08.267Z",
+        "SessionStartedLocal": "2024-09-19T08:33:08.2672301+02:00"
+      },
+      "SessionTaggingState": {
+        "State": "SessionSubmittedByTagger"
+      },
+      "DailySequenceNumber": 5,
+      "PlayerTrackingState": {
+        "PostProcessPlayerTracking": false
+      },
+      "OwningOrganizationId": "9939933f-99ee-4eb6-9962-8ab99e15ce44",
+      "IsVideoCaptureEnabled": true,
+      "PlayerTrackingVerified": false,
+      "IsPlayerTrackingEnabled": true,
+      "SystemConfigurationState": {
+        "Is3DSpinEnabled": true,
+        "IsRoboUmpEnabled": true,
+        "IsPtuVideoEnabled": true,
+        "IsPlayerTrackingEnabled": true,
+        "IsPlayerPositioningEnabled": true,
+        "IsNonNetworkedSystemEnabled": false,
+        "IsActiveMQIntegrationEnabled": false,
+        "IsPitchComIntegrationEnabled": true,
+        "IsArmingToolIntegrationEnabled": true,
+        "IsScoreboardIntegrationEnabled": true,
+        "IsUploadDevelopmentDataEnabled": false,
+        "IsBroadcastFeedIntegrationEnabled": true,
+        "IsLimitedInternetBandwidthEnabled": false,
+        "IsEdgertronicCameraIntegrationEnabled": true
+      },
+      "IsPlayerPositioningEnabled": true
     }
   }
 ]
